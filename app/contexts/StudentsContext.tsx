@@ -34,21 +34,21 @@ interface StudentsProviderProps {
 export const StudentsProvider: React.FC<StudentsProviderProps> = ({ children }) => {
   const [students, setStudents] = useState<Student[]>([
     {
-      name: 'John Doe',
+      name: 'Chiamaka Edeh',
       studentId: '12345',
       className: 'Math 101',
       imageUrl: 'https://robohash.org/12345',
       variant: 'primary'
     },
     {
-      name: 'Jane Smith',
+      name: 'Agba Joe',
       studentId: '67890',
       className: 'Science 101',
       imageUrl: 'https://robohash.org/67890',
       variant: 'secondary'
     },
     {
-      name: 'Bob Johnson',
+      name: 'James Enoh',
       studentId: '54321',
       className: 'History 101',
       imageUrl: 'https://robohash.org/54321',
